@@ -1,0 +1,8 @@
+# Reportes y resultados
+reports/
+Seguridad/
+*.log
+*.tmp
+
+# Archivos sensibles
+hashes_previos.txt
